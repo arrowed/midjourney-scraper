@@ -11,7 +11,7 @@ RUN uv sync --frozen --no-install-project --no-dev
 
 ##### Stage 2: Final/runtime
 
-FROM python:3.13-slim-bookworm as final
+FROM python:3.14-slim-bookworm as final
 
 WORKDIR /app
 
